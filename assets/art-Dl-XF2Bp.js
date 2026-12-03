@@ -418,4 +418,149 @@ on the painted section, and you don’t want to do that because you’ve already
 Duration of pain: approximately five years. Ranked 7/10 on the scale. This is the third time she has sought care, previous scans inconclusive.
 
 you’re tired.
+`},{id:17,title:`Making Paper`,genre:`Poetry`,tags:[`Loss`,`Memory`,`Art-Making`,`Lyric`],date:`November 2026`,excerpt:`they did turn brown after all.`,readTime:`1 min read`,color:`#c9b48f`,content:`I tear up
+the newspapers, the magazines.
+The daily ads, the sports columns, the obituaries.
+Last year's train tickets, a delivery bag, and the playbill I got at the show you played in as the concertmaster.
+At the top of the pile, two mini golf tickets from senior year of high school
+the last week I spent with you.
+They expand in the water, leaching into a yellow soupy dye.
+I swirl with both hands until everything’s submerged
+and my skin is raw but somehow
+no more yellow.
+
+In the morning the papers give up their ink;
+they relax into mush.
+When I blend the mixture,
+pull it from the water onto the mold and deckle,
+I make sure to add the leaves we collected
+freshman year of college, the first time I ever saw fall.
+All I wanted was to hold onto it
+and I thought the leaves would never change
+if I was gentle enough, if I was kind,
+if I sealed them away in a bag in my room.
+
+When the paper dries I stack it on my desk,
+a grayish color, speckled with leaf—
+
+they did turn brown after all.
+
+I just thought you’d like to know.
+`},{id:18,title:`Please Hold`,genre:`Poetry`,tags:[`Acceptance`,`Nature`,`Contemporary`],date:`November 2026`,excerpt:`at least you’re in line with the worms`,readTime:`1 min read`,color:`#9fb3c8`,content:`The world isn’t against you.
+It’s got its own life to live, two legs to walk on, morning commute.
+It turns on the tv, shakes its head to the same old news stories.
+Each day you come to its desk or ring it on the phone, beg for an answer from the manager
+or for forgiveness.
+
+It’s not ignoring you.
+It just can’t always hear your cries
+over the sounds of the atoms smashing together, the too-small children wailing, and the big men shaking bags of money to suck black from crumbling ground.
+
+It’s not promising to get to you.
+But every time you call, at least you’re in line with the worms, listening to the same bird calls,
+and you’ll both get static
+when you reach the other end.
+`},{id:19,title:`The First Day`,genre:`Poetry`,tags:[`Transformation`,`Belonging`,`Surrealism`],date:`November 2026`,excerpt:`a fountain / that fills in me / until it is me.`,readTime:`1 min read`,color:`#e3a9b4`,content:`I see
+bluing and graying, pinking and redding
+swirling, teeming fields
+of warming and pricking
+sinking and sliding.
+
+She hands me
+a mound—melting and writhing—
+and from it a fountain
+that fills in me
+until it is me.
+
+I move
+and a new clanging, crunching brightness
+floods the air around me
+becoming everything
+that is alive
+everything
+that is.
+`},{id:20,title:`As Wind`,genre:`Poetry`,tags:[`Nature`,`Transformation`,`Minimalism`],date:`November 2026`,excerpt:`I trade part of myself for pollen / with the asters`,readTime:`1 min read`,color:`#b5cfa0`,content:`I become breath
+then air.
+
+I tumble
+into the sky
+fill the yard with my body,
+taste fly wings and sparrow heads.
+
+Sliced in half
+between false hawksweed
+I trade part of myself for pollen
+with the asters
+until leafcutters mix us back
+with water.
+
+And I fall.
+
+And I am breath again.
+`},{id:21,title:`We Fall Off a Cliff.`,genre:`Poetry`,tags:[`Abuse`,`Memory`,`Contemporary`],date:`November 2026`,excerpt:`I cry / out of neither eye / instead of just the right.`,readTime:`1 min read`,color:`#a7a3b8`,content:`You drive more slowly now.
+More carefully.
+
+I sit in the passenger seat, reading
+and I only check a few times
+if you’re on your phone or if you’re speeding.
+
+You don’t yell at me, this time,
+when I tell you to turn a little later than you’d like
+(you do yell, when the next car doesn’t use the turn signal).
+
+I cry
+out of neither eye
+instead of just the right.
+(You taught me that one.)
+
+This time, I turn the radio up; I sing along.
+We get home.
+I’m not as nauseous as usual.
+
+When I climb into bed again
+I’m in the passenger seat,
+I’m begging you to slow down,
+and you ignore me,
+and every time
+`},{id:22,title:`“You’re definitely my star child, the easier one.”`,genre:`Poetry`,tags:[`Abuse`,`Memory`,`Experimental`,`Prose`],date:`December 2026`,excerpt:`Twenty seconds, twenty seconds, twenty seconds…`,readTime:`4 min read`,color:`#e8c27a`,content:`Twenty seconds, and then you have to get out of bed.
+
+1. The day starts at 5:30am. Even if you stayed up until midnight doing homework, or sobbed for two hours just to fall asleep.
+
+2. Only ten hours until school ends. Only eighteen hours until you get to go back to sleep. Only five days until the weekend. Only three months until summer. Only five years until you escape…
+
+3. Get food in your mouth, put on clothes. Get in the car. Get on the bus. Get on the train. Get on the second bus. Arrive at school. 8:15am.
+
+4. Only eight hours until school ends. Only sixteen hours until you get to go back to sleep. Only five days until the weekend. Only three months until summer. Only five years.
+
+5. While you’re on the train, one friend will try to steal your phone, while the other pushes you into the corner. It’s only forty minutes, and you’ll be okay because your best friend hits them with a lunchbox or a metal water bottle on days they won’t stop. You scream, and the security guard tells you to shut up.
+
+6. Only eight hours until school ends. Only sixteen hours until you get to go back to sleep. Only five days until the weekend. Only three months until summer.
+
+7. You show one of the girls your drawings, and she laughs at it. For the next five years, she sends it into group chats randomly, even though you work diligently, even though you get better.
+
+8. Only seven hours until school ends. Only fourteen hours until you get to go back to sleep. Only five days until the weekend.
+
+9. At school you go to your first class. English. Your teacher gives you an 89. You cry and beg her to change it so that your mom doesn't yell at her over the phone.
+
+10. Only seven hours until school ends. Only fourteen hours until you get to go back to sleep.
+
+11. You walk through the hallways; two kids you don’t know very well start hissing at you. They think you’re a furry, maybe?
+
+12. Only six hours until school ends. Only thirteen hours until sleep.
+
+13. Go to lunch, sit with more friends. Some of them like you, and you play games together. Secretly your best friend gives you her sandwich, her mom has seen your lunch so she knows. She always packs an extra.
+
+14. Only five hours until school ends.
+
+15. One of them talks to you all the time after school, she even tells you she loves you and that she wants to go on a roadtrip with you after graduating. When summer comes, she tells you all her darkest thoughts. You set your alarm in the middle of the night so she’s never alone. When autumn comes, she gets better. She never responds to you again.
+
+16. Only four hours.
+
+17. You go to math, the youngest in geometry by two years, you love it and you know you’re good at it. The teacher looks at your colorful highlighters, your sloppy handwriting, and tells you to slow down, you’re making stupid mistakes. Stupid, stupid, stupid…
+
+18. Only three.
+
+19. School ends. You take a bus to a train to another bus to a car. You get home, 5:30pm. You spend four hours on your homework. You tell yourself you don’t get to eat until it’s done.
+
+20. Twenty seconds, twenty seconds, twenty seconds…
 `}],kn=new Set([`Allegory`,`Contemporary`,`Experimental`,`Fable`,`Humor`,`Lyric`,`Minimalism`,`Philosophical`,`Prose`,`Surrealism`]),An=e=>kn.has(e)?`structure`:`theme`,jn=[`january`,`february`,`march`,`april`,`may`,`june`,`july`,`august`,`september`,`october`,`november`,`december`];function $(e){let[t,n]=e.toLowerCase().split(` `);return Number(n)*100+jn.indexOf(t)}var Mn=[...On].sort((e,t)=>$(t.date)-$(e.date)||t.id-e.id);export{Mn as n,An as r,Dn as t};
